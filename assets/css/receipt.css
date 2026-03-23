@@ -1,0 +1,439 @@
+/**
+ * RECEIPT PAGE STYLES
+ * Clean, professional receipt design matching system theme
+ */
+
+.receipt-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    
+}
+
+.receipt-card {
+    background: white;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+.receipt-header {
+    background: linear-gradient(135deg, var(--secondary-color), var(--secondary-color));
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.receipt-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.receipt-header p {
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.success-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255,255,255,0.2);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+.success-badge i {
+    font-size: 1.2rem;
+}
+
+.receipt-body {
+    padding: 2rem;
+}
+
+/* Company Info */
+.company-info {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px dashed var(--border-color);
+}
+
+.company-info h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 0.25rem;
+}
+
+.company-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* Receipt Meta */
+.receipt-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background: var(--light-bg);
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+}
+
+.meta-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.receipt-number {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+}
+
+.receipt-number span {
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+.receipt-date {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.receipt-date i {
+    color: var(--primary-color);
+    margin-right: 0.3rem;
+}
+
+.meta-right {
+    background: #d4edda;
+    color: #155724;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Section Styles */
+.receipt-section {
+    margin-bottom: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.section-title {
+    background: var(--light-bg);
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section-title i {
+    color: var(--primary-color);
+}
+
+.section-content {
+    padding: 1.5rem;
+}
+
+/* Info Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.info-label {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.info-label i {
+    color: var(--primary-color);
+    width: 18px;
+}
+
+.info-value {
+    font-weight: 600;
+    color: var(--secondary-color);
+    font-size: 1rem;
+}
+
+/* Payment Summary Table */
+.payment-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.payment-table tr {
+    border-bottom: 2px dashed var(--border-color);
+}
+
+.payment-table tr:last-child {
+    border-bottom: none;
+}
+
+.payment-table td {
+    padding: 1rem 0;
+}
+
+.payment-table .label {
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.payment-table .value {
+    font-weight: 600;
+    color: var(--secondary-color);
+    text-align: right;
+}
+
+.payment-table .total {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* Payment Method Badge */
+.payment-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.payment-badge.mtn {
+    background: yellow;
+    color: black;
+}
+
+.payment-badge.orange {
+    background: orange;
+    color:white;
+}
+
+.payment-badge.card {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.payment-badge.cash {
+    background: skyblue;
+    color: rgb(30, 102, 30);
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.btn {
+    flex: 1;
+    min-width: 150px;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color:var(--secondary-color);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 126, 34, 0.3);
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+    background: var(--secondary-color);
+    color: white;
+}
+
+/* Simulation Note */
+.simulation-note {
+    background: #fff3cd;
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    margin: 2rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.simulation-note i {
+    font-size: 1.5rem;
+}
+
+.simulation-note strong {
+    font-weight: 700;
+}
+
+/* Dashboard Link */
+.dashboard-link {
+    text-align: center;
+    margin: 1.5rem 0;
+    
+    
+}
+
+.dashboard-link a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    /* transition: var(--transition); */
+    
+}
+
+.dashboard-link a:hover {
+    color: white;
+    transform: translateX(-5px);
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .receipt-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .receipt-header {
+        background: #f8f9fa;
+        color: black;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    .receipt-header h1 {
+        color: var(--primary-color);
+    }
+    
+    .success-badge {
+        border: 1px solid rgb(40, 156, 63);
+        color: rgb(23, 171, 82);
+        background: transparent;
+    }
+    
+    .meta-right {
+        border: 1px solid #27ae60;
+        color: #27ae60;
+        background: transparent;
+    }
+    
+    .payment-badge {
+        border: 1px solid currentColor;
+        background: transparent !important;
+    }
+    
+    .btn, .simulation-note, .dashboard-link {
+        display: none !important;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .receipt-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .receipt-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .receipt-body {
+        padding: 1.5rem;
+    }
+    
+    .section-content {
+        padding: 1rem;
+    }
+    
+    .payment-table td {
+        padding: 0.75rem 0;
+    }
+}
